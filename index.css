@@ -1,0 +1,23 @@
+ *{   
+     margin: 0;  
+     padding: 0; 
+      box-sizing: border-box;  
+            
+     font-family: Arial,
+    Helvetica, sans-serif;
+ } 
+ h1 {
+background-color: #8989;
+color: #0988;
+text-align: center;
+margin: 0;
+padding: 0;
+
+
+}
+p{
+background-color: rgb(130, 169, 203);
+color: #343445;
+margin: 10px;
+padding: 20px;
+}
